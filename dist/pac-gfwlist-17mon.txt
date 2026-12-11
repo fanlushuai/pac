@@ -8741,6 +8741,7 @@ var DOMAINS = {
     "buzzorange": 0,
     "buzzsprout": 0,
     "bvpn": 0,
+    "cohere": 0,
     "cnyes": 0,
     "clashyun": 0,
     "ctinsider": 0,
@@ -11626,6 +11627,7 @@ var DOMAINS = {
   "pro": {
     "popai": 0,
     "huobi": 0,
+    "buygpt": 0,
     "cutout": 0,
     "plexvpn": 0
   },
