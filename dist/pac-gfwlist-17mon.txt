@@ -9122,6 +9122,7 @@ var DOMAINS = {
     "huhangfei": 0,
     "hung-ya": 0,
     "hyperrate": 0,
+    "itsacg": 0,
     "investing": 0,
     "idcflare": 0,
     "india": 0,
@@ -9345,6 +9346,7 @@ var DOMAINS = {
     "myparagliding": 0,
     "mypopescu": 0,
     "myspacecdn": 0,
+    "nhentai": 0,
     "nextapple": 0,
     "njavtv": 0,
     "njav": 0,
@@ -10318,6 +10320,7 @@ var DOMAINS = {
     "duihua": 0,
     "duihuahrjournal": 0,
     "dvorak": 0,
+    "ehgt": 0,
     "edx-cdn": 0,
     "everipedia": 0,
     "e-hentai": 0,
@@ -10949,10 +10952,7 @@ var DOMAINS = {
     "netlify": 0,
     "rsshub": 0,
     "raphael": 0,
-    "tokenplus": {
-      "@": 0,
-      "*": 1
-    },
+    "tokenplus": 0,
     "vercel": 0
   },
   "tw": {
