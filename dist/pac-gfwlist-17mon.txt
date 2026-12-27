@@ -8570,6 +8570,8 @@ var DOMAINS = {
     "91porny": 0,
     "99btgc01": 0,
     "9bis": 0,
+    "anntw": 0,
+    "asiatimes": 0,
     "arcgis": {
       "livingatlas": 0,
       "basemaps": 0,
@@ -8741,6 +8743,7 @@ var DOMAINS = {
     "buzzorange": 0,
     "buzzsprout": 0,
     "bvpn": 0,
+    "chiangraitimes": 0,
     "cohere": 0,
     "cnyes": 0,
     "clashyun": 0,
@@ -8991,6 +8994,7 @@ var DOMAINS = {
     "fullservicegame": 0,
     "furinkan": 0,
     "fxcm-chinese": 0,
+    "gunosy": 0,
     "gate": 0,
     "grokipedia": 0,
     "gfwbao": 0,
@@ -9122,6 +9126,7 @@ var DOMAINS = {
     "huhangfei": 0,
     "hung-ya": 0,
     "hyperrate": 0,
+    "i-meihua": 0,
     "itsacg": 0,
     "investing": 0,
     "idcflare": 0,
@@ -9175,6 +9180,7 @@ var DOMAINS = {
     "ivonblog": 0,
     "ixquick": 0,
     "iyouport": 0,
+    "j-cast": 0,
     "javchu": 0,
     "justmysockscn": 0,
     "jav321": 0,
@@ -9232,6 +9238,9 @@ var DOMAINS = {
     "ktzhk": 0,
     "kurtmunger": 0,
     "kzaobao": 0,
+    "livedoor": {
+      "news": 0
+    },
     "lifesitenews": 0,
     "ludepress": 0,
     "lingualeo": 0,
@@ -9346,6 +9355,8 @@ var DOMAINS = {
     "myparagliding": 0,
     "mypopescu": 0,
     "myspacecdn": 0,
+    "nifty": 0,
+    "newspicks": 0,
     "nhentai": 0,
     "nextapple": 0,
     "njavtv": 0,
@@ -9598,6 +9609,8 @@ var DOMAINS = {
     "rssmeme": 0,
     "rumble": 0,
     "rusvpn": 0,
+    "smartnews": 0,
+    "slownews": 0,
     "shanghainationalparty": 0,
     "soulogic": 0,
     "supjav": 0,
@@ -9731,6 +9744,8 @@ var DOMAINS = {
     "sydneytoday": 0,
     "syncback": 0,
     "sotwe": 0,
+    "thaipbsworld": 0,
+    "thaiexaminer": 0,
     "thewitnesshk": 0,
     "thestar": 0,
     "theonlinecitizen": 0,
@@ -10564,6 +10579,7 @@ var DOMAINS = {
     "standwithhk": 0,
     "studentsforafreetibet": 0,
     "sylfoundation": 0,
+    "thaipublica": 0,
     "themoviedb": {
       "api": 0
     },
@@ -10975,6 +10991,8 @@ var DOMAINS = {
       "books": 0,
       "bookwalker": 0,
       "businesstoday": 0,
+      "cdns": 0,
+      "cnews": 0,
       "cmmedia": 0,
       "ctee": 0,
       "cht": 0,
@@ -10988,6 +11006,7 @@ var DOMAINS = {
       "free": 0,
       "ftv": 0,
       "ftvnews": 0,
+      "globalnewstv": 0,
       "gamer": 0,
       "gamez": 0,
       "gohappy": 0,
@@ -11009,6 +11028,7 @@ var DOMAINS = {
       "money-link": 0,
       "nexttv": 0,
       "ntdtv": 0,
+      "pinview": 0,
       "pubu": 0,
       "python": 0,
       "qgirl": 0,
@@ -11018,6 +11038,7 @@ var DOMAINS = {
       "ruten": 0,
       "sanmin": 0,
       "southnews": 0,
+      "taiwantimes": 0,
       "taiwannews": 0,
       "treemall": 0,
       "ttv": 0,
@@ -11115,6 +11136,7 @@ var DOMAINS = {
     "shopee": 0,
     "showwe": 0,
     "soh": 0,
+    "taronews": 0,
     "taiwantoday": 0,
     "taaze": 0,
     "wikis": 0,
@@ -11183,12 +11205,30 @@ var DOMAINS = {
         "auctions": 0,
         "search": 0
       },
+      "chugoku-np": 0,
+      "chibanippo": 0,
       "coat": 0,
+      "hokkaido-np": 0,
+      "kyoto-np": 0,
+      "kobe-np": 0,
       "kadokawa": 0,
       "kk-whys": 0,
+      "tbs": {
+        "newsdig": 0
+      },
+      "ntv": {
+        "news": 0
+      },
+      "nishinippon": 0,
+      "okinawatimes": 0,
       "oricon": 0,
       "rakuten": 0,
-      "softether": 0
+      "softether": 0,
+      "tv-tokyo": {
+        "txbiz": 0
+      },
+      "tokyo-np": 0,
+      "yomiuri": 0
     },
     "kawaiikawaii": 0,
     "mvg": 0,
@@ -11204,21 +11244,35 @@ var DOMAINS = {
     },
     "twitter": 0,
     "ameblo": 0,
+    "businessinsider": 0,
+    "bunshun": 0,
     "baidu": 0,
     "ci-en": 0,
     "conoha": 0,
+    "diamond": 0,
     "dl-laby": 0,
     "epochtimes": 0,
     "eyevio": 0,
     "fril": 0,
     "giga-web": 0,
+    "ismedia": {
+      "jbpress": 0
+    },
     "go": {
       "jma": 0,
       "npa": 0
     },
+    "kanaloco": 0,
+    "mainichi": 0,
     "mercari": 0,
     "megalodon": 0,
     "mixi": 0,
+    "or": {
+      "nhk": {
+        "www3": 0
+      },
+      "yasukuni": 0
+    },
     "naver": {
       "line": 0
     },
@@ -11226,16 +11280,14 @@ var DOMAINS = {
     "nicoseiga": 0,
     "nicovideo": 0,
     "orn": 0,
+    "president": 0,
     "pinterest": 0,
     "r10s": 0,
     "tibethouse": 0,
     "twipple": 0,
     "vpngate": 0,
     "woopie": 0,
-    "xcity": 0,
-    "or": {
-      "yasukuni": 0
-    }
+    "xcity": 0
   },
   "tv": {
     "dnvod": 0,
